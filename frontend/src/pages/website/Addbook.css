@@ -1,0 +1,47 @@
+.auth-right1 {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.card-box2 {
+  display: flex;
+  justify-content: center;
+  border: 1px solid gainsboro;
+  height: 90vh;
+  margin: 50px 30px 0 30px;
+  box-shadow: 5px 5px 15px 5px rgba(0, 0, 0, 0.3);
+}
+
+.auth-card1 {
+  border-radius: 12px;
+  width: 350px;
+  text-align: center;
+  height: 80vh;
+  color: #1e3f22;
+}
+
+.auth-card1 h2 {
+  margin-bottom: 0.5rem;
+}
+
+.auth-card1 p {
+  margin-bottom: 1.5rem;
+  color: #8b8b8b;
+}
+
+.auth-card1 form {
+  display: flex;
+  flex-direction: column;
+  /* gap: 1rem; */
+}
+
+.p-inputtext {
+    border: 1px solid #1e3f22;
+    outline: none;
+    width: 22rem;
+}
+
+.book {
+    margin-top: 2rem;
+}

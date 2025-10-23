@@ -1,0 +1,27 @@
+.btn-class {
+    display: flex;
+    gap: 10px;
+}
+
+.avatar {
+    margin-top: 2px;
+    width: 2.5rem;
+    height: 2.5rem;
+    background-color: #1e3f22;
+    color: white;
+}
+
+.btn-logout {
+    width: 2.5rem;
+    height: 2.5rem;
+    margin-top: 2px;
+}
+
+.logo-icon {
+  font-size: 2.5rem; 
+  color: #1e3f22; 
+  margin-right: -12px;
+  margin-left: 10px;
+}
+
+
